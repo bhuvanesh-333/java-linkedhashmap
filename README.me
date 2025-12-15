@@ -1,0 +1,45 @@
+# Java LinkedHashMap Demo
+
+This is a simple Java program that demonstrates how `LinkedHashMap` works in Java:
+- Maintains insertion order
+- Handles duplicate keys
+- Allows `null` keys and values
+
+## What this code shows
+
+The class `p` has two static methods:
+
+1. `dispaly()`
+   - Uses `LinkedHashMap<Integer, Integer>`
+   - Adds entries with:
+     - `null` keys and `null` values
+     - Duplicate keys (same key added multiple times)
+     - Multiple integer key-value pairs
+   - Prints the map to show:
+     - How duplicate keys overwrite previous values
+     - That insertion order of keys is preserved
+     - That `null` key is allowed
+
+2. `output()`
+   - Uses `LinkedHashMap<String, Integer>`
+   - Adds string keys with integer values
+   - Uses duplicate key `"a"` to show that the last value replaces the previous one
+   - Prints the map to show insertion order and final key-value pairs
+
+## Code structure
+
+- `linkedhashmap.java`
+  - Contains:
+    - Class `p` with methods `dispaly()` and `output()`
+    - Class `linkedhashmap` with the `main` method
+- Package name: `collections`
+
+## How to run
+
+1. Make sure you have Java (JDK 8 or above) installed.
+2. Keep the file inside a folder structure matching the package:
+src/
+collections/
+linkedhashmap.java3. Compile:
+javac src/collections/linkedhashmap.javajava -cp src collections.linkedhashmap
+You should see the output of both `dispaly()` and `output()` showing how `LinkedHashMap` maintains insertion order and handles duplicate keys.
